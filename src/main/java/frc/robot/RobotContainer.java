@@ -169,7 +169,13 @@ public class RobotContainer {
     driver_RightBumper_Function.whileTrue(new IntakeCommand(true));
     driver_LeftBumper_Function.whileTrue(new IntakeCommand(false));
     driver_Start_Function.onTrue(new IntakeExtensionCommand());
+<<<<<<< HEAD
     // driverLeftDpad.whileTrue(new AutoAlignClimb(AlignPosition.LeftOffset, 0));
+=======
+    driver_B_Function.onTrue(new InstantCommand(() -> s_IntakeExtensionSubsystem.setIsJiggling(true)));
+    driver_B_Function.onFalse(new InstantCommand(() -> s_IntakeExtensionSubsystem.setIsJiggling(false)));
+    driver_X_Function.whileTrue(new SpindexerCommand(false));
+>>>>>>> d06d2a7 (Spindexer reverse safety)
     // driverRightDpad.whileTrue(new AutoAlignClimb(AlignPosition.RightOffset, 0));
     // driver_Y_Function.whileTrue(new L1Climb());
   }
