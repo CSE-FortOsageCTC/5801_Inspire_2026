@@ -17,7 +17,6 @@ import frc.robot.Constants;
 import frc.robot.SwerveModule;
 
 public class IntakeExtensionSubsystem extends SubsystemBase {
-    //probably two motors
     // private static TalonFX extensionMaster;
     // private static TalonFX extensionFollower;
 
