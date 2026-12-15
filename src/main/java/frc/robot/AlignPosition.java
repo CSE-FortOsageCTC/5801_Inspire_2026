@@ -32,7 +32,7 @@ public enum AlignPosition {
 
         if (alignPosition == null) {
             alignPosition = LeftOffset;
-        }
+        } // balalalalala
 
         if (alignOffset == null) {
             setPosition(NoPos);
